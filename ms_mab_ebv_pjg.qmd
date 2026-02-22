@@ -1,14 +1,16 @@
----
 title: "Avances en Terapias contra el Virus de Epstein-Barr: Una Nueva Esperanza"
 subtitle: "Resumen de investigación para el público general"
-author: "Análisis Basado en Chhan et al., 2026"
+author: "Philip Gerrish"
 format:
   html:
-    theme: cosmo
+    theme: lux
+    css: styles.css
     toc: true
     number-sections: true
 lang: es
 ---
+
+![Concepto de anticuerpos monoclonales contra el virus de Epstein-Barr](images/header.png){.header-img}
 
 ## Introducción
 El virus de Epstein-Barr (VEB) es un patógeno ubicuo responsable de la mononucleosis infecciosa y está fuertemente vinculado a diversos tipos de cáncer y trastornos neurodegenerativos [1, 2]. A pesar de su impacto global, no existen vacunas ni tratamientos específicos aprobados hasta la fecha [3, 4]. Esta investigación presenta el desarrollo de anticuerpos monoclonales (mAbs) genéticamente humanos que bloquean la entrada del virus en las células del cuerpo [4, 5].
